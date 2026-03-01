@@ -1,0 +1,54 @@
+.project{
+    width: 1920px;
+    background-color: rgba(var(--backVar),1);
+    background: linear-gradient(to top, rgba(var(--backDarker2)), var(--backDarker));
+    padding-top: 100px;
+    padding-bottom: 100px;
+}
+.projectContainer{
+    width: 1400px;
+    margin-left: auto;
+    margin-right: auto;
+}
+.projectGrid{
+    display: grid;
+    grid-template-columns: auto auto;
+    gap: 1.5rem
+}
+.gridElement{
+    text-align: center;
+    height: 400px;
+    background-color: rgba(var(--backDarkerVar), 0.8);
+    border-radius: 50px;
+    padding: 50px;
+    transition: transform 0.3s ease-out;
+}
+.gridElement:hover{
+    transform: scale(1.05);
+}
+.gridContent{
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    align-items: center;
+    justify-content: space-around;
+}
+.gridContent > div{
+    margin-bottom: 1.5rem;
+}
+.projectImg{
+    margin-left: auto;
+    margin-right: auto;
+    width: 50%;
+    height: 250px;
+    transition: all 0.2s ease-out;
+}
+.projectImg:hover{
+    transform: scale(1.1);
+    cursor: pointer;
+}
+.projectImg img{
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}

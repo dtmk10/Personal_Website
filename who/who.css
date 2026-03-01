@@ -1,0 +1,64 @@
+.who{
+    background-color: var(--backDarker);
+    width: 1920px;
+    padding-top: 100px;
+    padding-bottom: 100px;
+}
+.aboutContainer{
+    width: 1400px;
+    margin-left: auto;
+    margin-right: auto;
+}
+.aboutContainer > .textName{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    padding-left: 5%;
+}
+.content2Column{
+    display: flex;
+    justify-content: space-around;
+    height: 80%;
+    
+    margin-left: auto;
+    margin-right: auto;
+    width: 90%;
+}
+.aboutText{
+    
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: start;
+    width: 50%;
+    margin-right: auto !important;
+    margin-left: auto !important;
+    align-items:center;
+    padding-left: 0.75rem;
+    padding-right: 0.75rem;
+}
+.aboutText > .textHeader{
+    line-height: 50px;
+}
+.aboutText > .textParagraph{
+    margin-bottom: 1.5rem;
+}
+.modal{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.modal div{
+    height: 400px;
+    width: 500px;
+    background-color: var(--highlight);
+    border-radius: 20px;
+}
+@media screen and (max-width: 1200px) {
+    .content2Column{
+        flex-direction: column;
+    }
+    .aboutText{
+        width: 700px;
+    }
+}

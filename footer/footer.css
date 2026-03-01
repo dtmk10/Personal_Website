@@ -1,0 +1,40 @@
+footer{
+    width: 1920px;
+    background-color: rgba(var(--backDarker2));
+}
+footer > div{
+    text-align: center;
+}
+.footerContainer{
+    width: 1300px;
+    height: 150px;
+    margin-left: auto;
+    margin-right: auto;
+    display: flex;
+    justify-content: space-between;
+}
+.footerElement{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 20px;
+    width: 300px;
+    font-size: 1rem;
+}
+.mail{
+    font-style: oblique;
+}
+.mail:hover{
+    color: var(--highlight);
+    text-decoration-color: var(--highlight);
+    text-decoration-line: underline;
+    cursor: pointer;
+}
+a{
+    color: var(--font);
+}
+a:hover{
+    color: var(--highlight);
+    text-decoration-color: var(--highlight);
+    cursor: pointer;
+}
