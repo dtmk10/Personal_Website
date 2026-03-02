@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="formHandling.js" defer></script>
+    <title>Document</title>
+</head>
+<body>
+    <main class="clustal">
+        <form action="{{url_for("clustal")}}" method="post" id="form">
+            <label for="mainInput">Clustal Omega Input</label>
+            <textarea name="mainInput" id="mainInput" placeholder="Place PDB ID, Uniprot ID or Fasta here"></textarea>
+            <input type="file" name="fileInput" id="fileInput">
+            <input type="submit"></input>
+        </form>
+    </main>
+</body>
+</html>

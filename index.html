@@ -14,40 +14,40 @@
     <link rel="stylesheet" href="who/who.css">
     <link rel="stylesheet" href="projects/projects.css">
     <link rel="stylesheet" href="footer/footer.css">
-    <script src="./script.js" defer></script>
+    <script src="./scriptMain.js" defer></script>
     <title>Document</title>
 </head>
 <body>
-    <div class="hero">
+    <div class="hero" id="hero">
         <header>
             <div class="imgContainer"></div>
             <nav>
                 <div class="navList" id="navList">
-                    <div class="navItem">
+                    <div class="navItem" id="navIndex">
                         <div class="navText">
                             Index
                         </div>
                         <div class="navLine"></div>
                     </div>
-                    <div class="navItem">
+                    <div class="navItem" id="navAbout">
                         <div class="navText">
                             About Me
                         </div>
                         <div class="navLine"></div>
                     </div>
-                    <div class="navItem">
+                    <div class="navItem" id="navCurse">
                         <div class="navText">
                             My hobbie
                         </div>
                         <div class="navLine"></div>
                     </div>
-                    <div class="navItem">
+                    <div class="navItem" id="navContact">
                         <div class="navText">
                             Contact me
                         </div>
                         <div class="navLine"></div>
                     </div>
-                    <button class="navButton">
+                    <button class="navButton" id="navSciLog">
                         <span>S</span>ci<span>L</span>og
                     </button>
                 </div>
@@ -63,16 +63,16 @@
                     DIEGO
                 </div>
                 <div class="textParagraph appeal">
-                    Lorem ipsum dolor sit amet consectetur, adipisicing elit. Laboriosam maxime fuga facilis voluptatibus, explicabo quasi voluptate neque sapiente, consequatur optio asperiores amet tempore non commodi rerum quisquam porro assumenda veniam.
+                    Welcome to my personal website, here you can see a brief view of the landscape of things i like to do as well as bit of some of the projects i'm more proud to show. You can find also direct links to my socials.
                 </div>
                 <div class="contactLinks">
-                    <div class="linkedIn">
+                    <div class="linkedIn" id="linkedIn">
                         <img class="contact" src="asset/LinkedIn/linkedin-blue-icon-seeklogo.png"></img>
                     </div>
-                    <div class="gitHub">
+                    <div class="gitHub" id="gitHub">
                         <img class="contact" src="asset/GitHub/github-seeklogo.png" alt="">
                     </div>
-                    <div class="gmail">
+                    <div class="gmail" id="gmail">
                         <img class="contact" src="asset/Gmail/gmail-new-2020-seeklogo.png">
                     </div>
                 </div>
@@ -132,7 +132,7 @@
             </div>
         </main>
     </div>
-    <section class="who">
+    <section class="who" id="who">
         <div class="aboutContainer">
             <div class="content2Column">
                 <div class="aboutText">
@@ -148,14 +148,14 @@
                     </div>
                 </div>
                 <div class="modal">
-                    <div>
-                        
-                    </div>
+                    <video autoplay muted loop>
+                        <source src="asset/VID-20260119-WA0004.mp4" type="video/mp4">
+                    </video>
                 </div>
             </div>
         </div>
     </section>
-    <section class="project">
+    <section class="project" id="project">
         <div class="projectContainer">
             <div class="projectGrid">
                <div class="gridElement">
@@ -192,7 +192,7 @@
                         <div class="textParagraph">
                             Integrated tool for performing Multiple Sequence Alignment
                         </div>
-                        <div class="projectImg">
+                        <div class="projectImg" id="clustal">
                             <img src="asset/Projects/ClustalOmega.png" alt="">
                         </div>
                     </div>
@@ -200,7 +200,7 @@
             </div>
         </div>
     </section>
-    <footer>
+    <footer id="footer">
         <div class="footerContainer textParagraph">
             <div class="footerElement">
                 <div>

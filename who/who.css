@@ -48,10 +48,9 @@
     justify-content: center;
     align-items: center;
 }
-.modal div{
+.modal video{
     height: 400px;
     width: 500px;
-    background-color: var(--highlight);
     border-radius: 20px;
 }
 @media screen and (max-width: 1200px) {
