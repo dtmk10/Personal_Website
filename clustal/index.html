@@ -8,7 +8,7 @@
 </head>
 <body>
     <main class="clustal">
-        <form action="{{url_for("clustal")}}" method="post" id="form">
+        <form action="/clustalo" method="post" id="form">
             <label for="mainInput">Clustal Omega Input</label>
             <textarea name="mainInput" id="mainInput" placeholder="Place PDB ID, Uniprot ID or Fasta here"></textarea>
             <input type="file" name="fileInput" id="fileInput">
