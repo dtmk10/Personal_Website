@@ -14,6 +14,10 @@ def UNIPROT_retrieval(uniprot_IDs : list) -> str:
 
     if response.status_code == 200:
         combined_fasta = response.text
+
+        with open("input.txt", "w") as fd:
+            fd.write(combined_fasta)
+
         return combined_fasta
     else:
         raise ConnectionError(f"Error when making the request to UNIPROT, status code: {response.status_code}")
@@ -28,6 +32,10 @@ def PDB_retrieval(PDB_IDs : list) -> str:
 
     if response.status_code == 200:
         combined_fasta = response.text
+
+        with open("input.txt", "w") as fd:
+            fd.write(combined_fasta)
+
         return combined_fasta
     else:
         raise ConnectionError(f"Error when making the request to PDB, status code: {response.status_code}")
