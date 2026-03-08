@@ -1,0 +1,130 @@
+
+:root{
+    --back: rgba(221, 186, 70, 0.17);
+    --font: rgb(107, 53, 33);
+    --highlight: rgb(199, 46, 26);
+    --highlightHov: rgb(119, 27, 27);
+    --backDarker2: 191, 122, 44;
+    --backDarker: rgb(248, 230, 171);
+    --highlightShadow: rgba(142, 19, 3, 0.42);
+    --fontLighter: rgb(196, 139, 86);
+
+
+    --backVar:221, 186, 70;
+    --fontVar: 107, 53, 33;
+    --highlightVar: 199, 46, 26;
+    --highlightHovVar: 119, 27, 27;
+    --backDarker2Var: 191, 122, 44;
+    --backDarkerVar: 248, 230, 171;
+    --highlightShadowVar: 142, 19, 3, 0.42;
+    --fontLighterVar: 196, 139, 86;
+
+
+    --linkedInLogo: 10, 102, 194;
+    --gmailLogo: 197, 34, 31;
+    --darkGitHub: 36, 41, 46;
+    --sciLog: #5e65b1;
+}
+body{
+    background-color: rgba(var(--backVar),0.4);
+    color: var(--font);
+    font-family: "Montserrat";
+    width: 100%;
+    height: 900px;
+}
+main{
+    margin-left: auto;
+    margin-right: auto;
+    width: 500px;
+    max-width: 700px;
+    height: 100%;
+    display: flex;
+    align-items: center;
+}
+form{
+    height: 50%;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    padding: 50px;
+    border-radius: 50px;
+    background: linear-gradient(135deg, rgba(var(--highlightVar), 0.3), var(--backDarker));
+
+}
+.title{
+    font-size: 2rem;
+}
+label{
+font-weight: 600;
+}
+textarea{
+    background-color: var(--backDarker);
+    border: 0;
+    border-radius: 10px;
+    max-width: 100%;
+}
+textarea::placeholder{
+    color: var(--fontLighter);
+    font-family: "Monsterrat";
+    font-size: 0.8rem;
+    max-width: 100%;
+}
+select{
+    font-family: "Monsterrat";
+    color: var(--font);
+    font-size: 1rem;
+    text-shadow: 0 0 1px;
+    font-weight: 500;
+    background-color: var(--backDarker);
+    border-radius: 10px;
+    border: 0;
+    text-align: center;
+    width: 120px;
+    transition: all 0.3s ease-in;;
+}
+select:hover{
+    cursor: pointer;
+    border: 2px solid rgba(var(--backVar), 0.4);
+}
+input::file-selector-button{
+    font-family: "Monsterrat";
+    color: var(--font);
+    font-size: 1rem;
+    text-shadow: 0 0 1px;
+    font-weight: 500;
+    background-color: var(--backDarker);
+    border-radius: 10px;
+    border: 0;
+    text-align: center;
+    width: 100px;
+    cursor: pointer;
+    transition: all 0.3s ease-in;
+}
+input::file-selector-button:hover{
+    background-color: var(--highlight);
+    color: var(--backDarker);
+    border: 2px solid rgba(var(--backVar), 0.4);
+}
+.submitButton{
+    align-self: center;
+    height: 50px;
+    padding: 10px;
+    width: 120px;
+    color: var(--font);
+    text-shadow: 0 0 2px var(--font);
+    font-size: 1rem;
+    text-shadow: 0 0 1px;
+    font-weight: 500;
+    background-color: var(--backDarker);
+    border-radius: 10px;
+    box-shadow: 0 7px 9px var(--backDarker);
+    border: 0;
+    transition: all 0.3s ease-out;
+}
+.submitButton:hover{
+    background-color: var(--highlight);
+    color: var(--backDarker);
+    box-shadow: 0 0 0;
+    cursor: pointer;
+}

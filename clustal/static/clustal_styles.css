@@ -1,0 +1,192 @@
+
+:root{
+    --back: rgba(221, 186, 70, 0.17);
+    --font: rgb(107, 53, 33);
+    --highlight: rgb(199, 46, 26);
+    --highlightHov: rgb(119, 27, 27);
+    --backDarker2: 191, 122, 44;
+    --backDarker: rgb(248, 230, 171);
+    --highlightShadow: rgba(142, 19, 3, 0.42);
+    --fontLighter: rgb(196, 139, 86);
+
+
+    --backVar:221, 186, 70;
+    --fontVar: 107, 53, 33;
+    --highlightVar: 199, 46, 26;
+    --highlightHovVar: 119, 27, 27;
+    --backDarker2Var: 191, 122, 44;
+    --backDarkerVar: 248, 230, 171;
+    --highlightShadowVar: 142, 19, 3, 0.42;
+    --fontLighterVar: 196, 139, 86;
+
+
+    --linkedInLogo: 10, 102, 194;
+    --gmailLogo: 197, 34, 31;
+    --darkGitHub: 36, 41, 46;
+    --sciLog: #5e65b1;
+}
+body{
+    font-family: "Monsterrat";
+    color: var(--font);
+    width: 1920px;
+    height: 900px;
+    padding: 30px;
+    background-color: var(--back);
+}
+main{
+    display: flex;
+    flex-direction: column;
+    background: linear-gradient(135deg, rgba(var(--highlightVar), 0.4), rgba(var(--backDarkerVar),0.5));
+    border-radius: 20px;
+    padding: 30px;
+}
+.title{
+    font-size: 2rem;
+    padding: 10px;
+}
+.formatOptions{
+    display: flex;
+    gap: 10px;
+    padding: 10px;
+}
+.formatOptions > button{
+    width: 150px;
+    height: 30px;
+    font-family: inherit;
+    color: inherit;
+    font-weight: 400;
+    font-size: 1rem;
+    border: 0;
+    background-color: var(--backDarker);
+    border-radius: 10px;
+    transition: all 0.3s ease-in;
+}
+.formatOptions > button:hover{
+    background-color: var(--highlight);
+    cursor: pointer;
+    color: var(--backDarker);
+}
+.formatOptions > .active{
+    border: 2px solid var(--highlight);
+}
+.viewToggle{
+    background-color: var(--backDarker);
+    margin-right: auto;
+    width: 200px;
+    padding: 10px;
+    margin: 10px;
+    display: flex;
+    justify-content: space-around;
+    border-radius: 20px;
+    margin-bottom: 30px;
+}
+.viewToggle > label{
+    padding-left: 8px;
+    padding-right: 8px;
+    border-radius: 10px;
+    transition: all 0.2s ease;
+}
+.viewToggle > label:hover{
+    background-color: var(--highlight);
+    color: var(--backDarker);
+}
+.download{
+    margin-top: 30px;
+    height: 50px;
+    padding: 10px;
+    width: 120px;
+    color: var(--font);
+    text-shadow: 0 0 2px var(--font);
+    font-size: 1rem;
+    text-shadow: 0 0 1px;
+    font-weight: 500;
+    background-color: var(--backDarker);
+    border-radius: 10px;
+    box-shadow: 0 7px 9px var(--backDarker);
+    border: 0;
+    transition: all 0.3s ease-out;
+}
+.download:hover{
+    background-color: var(--highlight);
+    color: var(--backDarker);
+    box-shadow: 0 0 0;
+    cursor: pointer;
+}
+#webView{
+    max-height: 100vh;
+    max-width: 100%;
+    overflow-x: auto;
+    overflow-y: auto;
+    background-color: #ffe7de;
+    padding: 10px;
+}
+.msa{
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+}
+.rawView{
+    display: none;
+    max-height: 100vh;
+    max-width: 100%;
+    overflow-x: auto;
+    overflow-y: auto;
+    font-size: 1rem;
+    background-color: #ffe7de;
+    padding: 10px;
+}
+
+
+/* =========================================
+   LAYOUT 1: Ids Next To
+   ========================================= */
+.layout-next-to .msa {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+.layout-next-to .name_seq {
+    width: 150px; 
+    flex-shrink: 0;
+    margin-right: 15px;
+}
+
+/* =========================================
+   LAYOUT 2: Ids On Top
+   ========================================= */
+.layout-on-top .msa {
+    display: flex;
+    flex-direction: column;
+}
+.layout-on-top .name_seq {
+    margin-top: 2px;
+}
+.layout-on-top .msa{
+    gap: 0;
+}
+
+/* =========================================
+   LAYOUT 3: Ids Before (All IDs, then All Seqs)
+   ========================================= */
+.layout-grouped {
+    display: flex;
+    flex-direction: column;
+}
+
+.layout-grouped .msa {
+    display: contents; 
+}
+
+.layout-grouped .name_seq {
+    order: 1; 
+    margin-bottom: 2px;
+}
+
+.layout-grouped .seq {
+    order: 2; 
+    margin-bottom: 5px;
+}
+
+.layout-grouped .msa:first-child .seq {
+    margin-top: 20px;
+}

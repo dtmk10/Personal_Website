@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="static/clustal_styles.css">
+    <link rel="stylesheet" href="{{ url_for('static', filename='clustal_styles.css') }}">
+    <title>Clustal Output</title>
+</head>
+<body>
+    <main>
+    <div class="title">Clustal Omega Result</div>
+    <section class="formatOptions" id="formatOptions">
+        <button id="idsNextTo">Ids Next To</button>
+        <button id="idsOnTop">Ids On Top</button>
+        <button id="idsBefore">Ids Before</button>
+    </section>
+    <section class="rawOptions">
+        <div name="select_Options">
+            <div class="viewToggle" id="viewToggle">
+            <label>
+                <input type="radio" name="viewMode" value="web" checked> Web
+            </label>
+            <label>
+                <input type="radio" name="viewMode" value="raw"> {{ out_type }}
+            </label>
+            </div>
+        </div>
+    </section>
+    <div id="webView" class="webView">
+    {% for item in alignment_string %}
+    <div class="msa">
+        <div class="name_seq">
+            {{ item.id }}
+        </div>
+        <div class="seq">
+            {{ item.seq }}
+        </div>
+    </div>
+    {% endfor %}
+    </div>
+    <pre id="rawView" class="rawView">{{ alignment }}</pre>
+    <button type="button" id="download" class="download">Download</button>
+    </main>
+    <script src="{{ url_for('static', filename='clustal_view.js') }}" defer></script>
+</body>
+</html>

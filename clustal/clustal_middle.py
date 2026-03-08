@@ -3,6 +3,8 @@ from typing import TextIO
 import regex as re
 import API_handler
 import subprocess
+import time
+from Bio import AlignIO
 
 def is_binary(data : bytes | str) -> bool:
     """
@@ -21,9 +23,14 @@ class OutTypes:
     stockholm = "stockholm"
     vienna = "vienna"
 
+    def get_out_extension(outType : str):
+        if outType == "fasta":
+            return outType[0:2]
+        return outType[0:3]
 
-def input_validation(string : str) -> str:
-    with open(os.path.join(".","input.txt"), "w") as fd:
+
+def input_validation(string : str, filename : str) -> str:
+    with open(filename, "w") as fd:
             is_first_line = True
             input_type = None
             listLines = string.splitlines()
@@ -78,3 +85,18 @@ def clustal_executer(inputPath : str, output_format : OutTypes = OutTypes.fasta)
     )
     
     return result
+
+def cleanup_old_files(directory, max_age_s = 3600):
+    hour = time.time()
+    for filename in os.listdir(directory):
+        file_path = os.path.join(directory, filename)
+        if os.stat(file_path).st_mtime < hour - max_age_s:
+            try:
+                os.remove(file_path)
+            except OSError:
+                pass
+
+def set_dicts(outfilename : str, outType : OutTypes[object]):
+    alignment = AlignIO.read(outfilename, outType)
+    
+    return [{"id": r.id, "seq": str(r.seq)} for r in alignment]

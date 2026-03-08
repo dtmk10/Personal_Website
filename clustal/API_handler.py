@@ -1,6 +1,6 @@
 import requests
 
-def UNIPROT_retrieval(uniprot_IDs : list) -> str:
+def UNIPROT_retrieval(uniprot_IDs : list, filename : str) -> str:
     
     IDsjoined = ",".join(uniprot_IDs)
 
@@ -15,14 +15,14 @@ def UNIPROT_retrieval(uniprot_IDs : list) -> str:
     if response.status_code == 200:
         combined_fasta = response.text
 
-        with open("input.txt", "w") as fd:
+        with open(filename, "w") as fd:
             fd.write(combined_fasta)
 
         return combined_fasta
     else:
         raise ConnectionError(f"Error when making the request to UNIPROT, status code: {response.status_code}")
     
-def PDB_retrieval(PDB_IDs : list) -> str:
+def PDB_retrieval(PDB_IDs : list, filename : str) -> str:
     
     IDsjoined = ",".join(PDB_IDs)
 
@@ -33,7 +33,7 @@ def PDB_retrieval(PDB_IDs : list) -> str:
     if response.status_code == 200:
         combined_fasta = response.text
 
-        with open("input.txt", "w") as fd:
+        with open(filename, "w") as fd:
             fd.write(combined_fasta)
 
         return combined_fasta

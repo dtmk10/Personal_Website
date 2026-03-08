@@ -3,15 +3,20 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="static/form_styles.css">
+    <link rel="stylesheet" href="{{ url_for('static', filename='form_styles.css') }}">
     <script src="formHandling.js" defer></script>
     <title>Document</title>
 </head>
 <body>
     <main class="clustal">
         <form action="/clustalo" method="post" id="form" enctype="multipart/form-data">
-            <label for="mainInput">Clustal Omega Input</label>
+            <label for="mainInput" class="title">Clustal Omega Input</label>
             <textarea name="mainInput" id="mainInput" placeholder="Place PDB ID, Uniprot ID or Fasta here"></textarea>
-            <input type="file" name="FileInput" id="fileInput">
+            <input type="file" name="fileInput" id="fileInput">
 
             <label for="outOption">Output Options</label>
             <select name="outOption" id="output">
@@ -19,11 +24,9 @@
                 <option value="clustal">Clustal</option>
                 <option value="msf">Msf</option>
                 <option value="phylip">Phylip</option>
-                <option value="selex">Selex</option>
                 <option value="stockholm">Stockholm</option>
-                <option value="vienna">Vienna</option>
             </select>
-            <input type="submit"></input>
+            <input type="submit" class="submitButton" value="Do the MSA"></input>
         </form>
     </main>
 </body>
