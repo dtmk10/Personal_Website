@@ -3,8 +3,9 @@ import regex as re
 import subprocess
 import time
 from Bio import AlignIO
+from typing import Union
 
-def is_binary(data : bytes | str) -> bool:
+def is_binary(data : Union[str, bytes]) -> bool:
     """
     Test if the given bytes (for strings being false) are in binary
     """
@@ -94,7 +95,7 @@ def cleanup_old_files(directory, max_age_s = 3600):
             except OSError:
                 pass
 
-def set_dicts(outfilename : str, outType : OutTypes[object]):
+def set_dicts(outfilename : str, outType : str):
     alignment = AlignIO.read(outfilename, outType)
     
     return [{"id": r.id, "seq": str(r.seq)} for r in alignment]
