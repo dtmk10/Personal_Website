@@ -69,7 +69,7 @@ def input_validation(string : str, filename : str) -> str:
 
 def clustal_executer(inputPath: str, output_format: str = OutTypes.fasta): 
     clustal = [
-        "clustalo",
+        "/home/u301748/miniconda3/bin/clustalo",
         "-i", inputPath,
         f"--outfmt={output_format}",
         "-o", inputPath + ".out",
