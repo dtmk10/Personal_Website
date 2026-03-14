@@ -1,4 +1,5 @@
 import requests
+import sys
 
 def UNIPROT_retrieval(uniprot_IDs : list, filename : str) -> str:
     

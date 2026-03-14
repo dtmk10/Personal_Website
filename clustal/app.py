@@ -47,7 +47,6 @@ def clustal():
             return "No argument provided"
         try:
             inputType = input_validation(string, inputFile)
-            print(inputType)
 
             if inputType != "fasta":
                 ids = list()

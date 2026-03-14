@@ -1,7 +1,5 @@
 import os
-from typing import TextIO
 import regex as re
-import API_handler
 import subprocess
 import time
 from Bio import AlignIO

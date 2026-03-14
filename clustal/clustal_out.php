@@ -7,7 +7,6 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="static/clustal_styles.css">
-    <link rel="stylesheet" href="{{ url_for('static', filename='clustal_styles.css') }}">
     <title>Clustal Output</title>
 </head>
 <body>
@@ -25,26 +24,30 @@
                 <input type="radio" name="viewMode" value="web" checked> Web
             </label>
             <label>
-                <input type="radio" name="viewMode" value="raw"> {{ out_type }}
-            </label>
+                <input type="radio" name="viewMode" value="raw"> <?php echo htmlspecialchars($out_type); ?>
             </div>
         </div>
     </section>
     <div id="webView" class="webView">
-    {% for item in alignment_string %}
+    <?php foreach ($alignment_string as $item): ?>
     <div class="msa">
         <div class="name_seq">
-            {{ item.id }}
+            <?php echo htmlspecialchars($item['id']); ?>
         </div>
         <div class="seq">
-            {{ item.seq }}
+            <?php echo htmlspecialchars($item['seq']); ?>
         </div>
     </div>
-    {% endfor %}
+    <?php endforeach; ?>
     </div>
-    <pre id="rawView" class="rawView">{{ alignment }}</pre>
-    <button type="button" id="download" class="download">Download</button>
+    <pre id="rawView" class="rawView"> <?php echo htmlspecialchars($alignment); ?> </pre>
+        <button 
+            type="button" 
+            id="download" 
+            class="download">
+            Download
+        </button>
     </main>
-    <script src="{{ url_for('static', filename='clustal_view.js') }}" defer></script>
+    <script src="static/clustal_view.js" defer></script>
 </body>
 </html>

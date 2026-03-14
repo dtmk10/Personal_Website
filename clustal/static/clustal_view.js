@@ -56,7 +56,7 @@ document.addEventListener("DOMContentLoaded", () => {
         idsBefore.classList.add("active")
     })
 
-    download.addEventListener("click", () => {
-        window.location.href = "clustalo/download"
-    })
+    download.addEventListener('click', () => {
+        window.location.href = "download.php"
+    });
 })

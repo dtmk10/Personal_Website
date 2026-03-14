@@ -7,26 +7,25 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="static/form_styles.css">
-    <link rel="stylesheet" href="{{ url_for('static', filename='form_styles.css') }}">
     <script src="formHandling.js" defer></script>
     <title>Document</title>
 </head>
 <body>
     <main class="clustal">
-        <form action="/clustalo" method="post" id="form" enctype="multipart/form-data">
+        <form action="clustalo.php" method="post" id="form" enctype="multipart/form-data">
             <label for="mainInput" class="title">Clustal Omega Input</label>
             <textarea name="mainInput" id="mainInput" placeholder="Place PDB ID, Uniprot ID or Fasta here"></textarea>
             <input type="file" name="fileInput" id="fileInput">
 
             <label for="outOption">Output Options</label>
-            <select name="outOption" id="output">
+            <select name="outOption" id="outputPut">
                 <option value="fasta">Fasta</option>
                 <option value="clustal">Clustal</option>
                 <option value="msf">Msf</option>
                 <option value="phylip">Phylip</option>
                 <option value="stockholm">Stockholm</option>
             </select>
-            <input type="submit" class="submitButton" value="Do the MSA"></input>
+            <input type="submit" class="submitButton" value="Do the MSA">
         </form>
     </main>
 </body>
