@@ -21,7 +21,7 @@ if (!empty($_POST["mainInput"])){
 
 // Ensuring no overriding
 $temp_dir = sys_get_temp_dir();
-$input_file = tempnam($temp_dir, "msa_in_"); // What is the sense of this
+$input_file = tempnam($temp_dir, "msa_in_");
 file_put_contents($input_file, $input_text);
 
 $command = escapeshellcmd($python_path . ' ' . $script_path) . ' ' . escapeshellarg($input_file) . ' ' . escapeshellarg($out_type) . ' 2>&1';
@@ -43,7 +43,6 @@ if ($result && $result["status"] === "success"){
 
 } else {
     $error_msg = $result["message"] ?? "unknown Python execution Error";
-    die("<pre>DEBUG OUTPUT:\n" . htmlspecialchars($python_output) . "</pre>");
     echo "<h3>Execution Failed</h3>";
     echo "<p>" . htmlspecialchars($error_msg) . "</p>";
 }
