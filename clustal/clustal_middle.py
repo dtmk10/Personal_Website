@@ -67,19 +67,22 @@ def input_validation(string : str, filename : str) -> str:
                 fd.write(line + "\n")
             return input_type
 
-def clustal_executer(inputPath : str, output_format : OutTypes = OutTypes.fasta): # Can input a class object for the ouput formats
+def clustal_executer(inputPath: str, output_format: str = OutTypes.fasta): 
     clustal = [
         "clustalo",
         "-i", inputPath,
         f"--outfmt={output_format}",
         "-o", inputPath + ".out",
         "-t", "Protein",
-        "--force" # Temp
-    ] # Forced protein
+        "--force" 
+    ] 
+    
+    # Python 3.6 backwards-compatible subprocess call
     result = subprocess.run(
         clustal,
-        capture_output=True,
-        text=True,
+        stdout=subprocess.PIPE,       # Replaces capture_output=True
+        stderr=subprocess.PIPE,       # Replaces capture_output=True
+        universal_newlines=True,      # Replaces text=True
         check=True
     )
     
