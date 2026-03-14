@@ -106,3 +106,8 @@ nav{
         background-size: fill;
     }
 }
+@media screen and (max-width: 600px) {
+    .navButton{
+        display: none;
+    }
+}

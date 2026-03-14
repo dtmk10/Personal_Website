@@ -12,7 +12,7 @@ document.addEventListener("DOMContentLoaded", () => {
     const hero = document.getElementById("hero")
     const who = document.getElementById("who")
     const project = document.getElementById("project")
-    const footer = document.getElementById("footer")
+    const interests = document.getElementById("interests")
 
     // ContactLinks
     const linkedIn = document.getElementById("linkedIn")
@@ -36,10 +36,10 @@ document.addEventListener("DOMContentLoaded", () => {
         who.scrollIntoView({"behavior": "smooth"})
     })
     navCurse.addEventListener("click", () => {
-        project.scrollIntoView({"behavior": "smooth"})
+        interests.scrollIntoView({"behavior": "smooth"})
     })
     navContact.addEventListener("click", () => {
-        footer.scrollIntoView({"behavior": "smooth"})
+        project.scrollIntoView({"behavior": "smooth"})
     })
     navSciLog.addEventListener("click", () => {
         

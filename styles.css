@@ -1,4 +1,3 @@
-
 :root{
     --back: rgba(221, 186, 70, 0.17);
     --font: rgb(107, 53, 33);
@@ -25,7 +24,6 @@
     --darkGitHub: 36, 41, 46;
     --sciLog: #5e65b1;
 }
-
 body{
     font-family: 'Montserrat';
     box-sizing: border-box;

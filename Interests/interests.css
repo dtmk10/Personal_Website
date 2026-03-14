@@ -1,5 +1,6 @@
 .interests{
-    width: 1920px;
+    width: 100%;
+    max-width: 1920px;
     background-color: rgba(var(--backVar),1);
     background: linear-gradient(to top, var(--backDarker), rgba(var(--highlightVar),1));
     padding-top: 100px;
@@ -9,15 +10,15 @@
     background-size: cover;
 }
 .interestsContainer{
-    width: 1400px;
+    width: 73%;
     margin-left: auto;
     margin-right: auto;
     padding: 50px;
     background: linear-gradient(135deg, rgba(var(--backVar), 0.5), rgba(var(--backDarkerVar),0.5));
     border-radius: 20px 40px / 20px 40px;
     display: flex;
+    align-items: center;
     justify-content: space-around;
-    height: 500px;
 }
 .interestsContainer > div{
     width: 45%;
@@ -26,7 +27,9 @@
 }
 .topics{
     display: flex;
+    height: 500px;
     flex-direction: column;
+    align-items: normal;
     justify-content: space-around;
 }
 .content{
@@ -82,14 +85,13 @@
     width: 60%;
     border-radius: 20px;
 }
-
 .verticalContent{
     display: flex;
     height: 100%;
     width: 100%;
     justify-content: space-around;
     animation: fadeIn 0.3s ease-in forwards;
-    flex-direction: row !important;
+    flex-direction: row ;
 }
 .verticalContent > .textParagraph{
     padding: 30px;
@@ -101,4 +103,23 @@
 }
 .verticalContent > .textParagraph{
     text-align: center;
+}
+@media screen and (max-width:1520px) {
+    .interestsContainer{
+        flex-direction: column;
+    }
+    .topics{
+        align-items: center;
+    }
+    .interestsContainer > div{
+        width: 100%;
+    }
+}
+@media screen and (max-width:800px) {
+    .verticalContent#topic1{
+        flex-direction: column !important;
+    }
+    .topicTitle{
+        height: 90px;
+    }
 }
