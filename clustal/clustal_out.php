@@ -7,6 +7,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="static/clustal_styles.css">
+    <link rel="icon" type="image/png" href="../asset/leaf.png">
     <title>Clustal Output</title>
 </head>
 <body>

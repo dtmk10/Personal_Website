@@ -79,6 +79,7 @@
 }
 .topicContent > .textParagraph{
     text-align: center;
+    margin-bottom: 1rem;
 }
 .topicContent > .modal img{
     height: fit-content;
