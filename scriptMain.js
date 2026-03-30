@@ -1,5 +1,6 @@
 document.addEventListener("DOMContentLoaded", () => {
     const clustalLink = document.getElementById("clustal")
+    const sciLogLink = document.getElementById("SciLog")
 
     //NavList
     const navIndex = document.getElementById("navIndex")
@@ -27,6 +28,9 @@ document.addEventListener("DOMContentLoaded", () => {
 
     clustalLink.addEventListener("click", () => {
         window.location.href = window.location.href + "clustal"
+    })
+    sciLogLink.addEventListener("click", () => {
+        window.location.href = window.location.href + "SciLog"
     })
 
     navIndex.addEventListener("click", () => {
